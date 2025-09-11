@@ -1,1 +1,2 @@
-
+🤖 Robot Images
+These images show the robot in its original state before the latest code modifications and improvements.
